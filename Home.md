@@ -3,7 +3,7 @@
 A set of custom lightning component designed to be used in the Salesforce Visual Flow screens.
 
 ### nlib_flowHeader
-Provides the ability to display text styled by Lightning Design System classes.  Displays the option screen help text as a tooltip if it is present in your configuration.
+Provides the ability to display text styled by Lightning Design System classes.  Also displays the optional screen help text as a tooltip if it is present in your configuration.
 
 Inputs:
 * Header Text - this is the text that will be displayed
@@ -11,7 +11,7 @@ Inputs:
 
 
 ### nlib_flowNavigation
-Provides a flexible navigation component to level up your navigation options.
+Provides a flexible navigation component to level up your navigation buttons.
 
 By default the component will display the standard navigation buttons in much the same way the default footer will.  You can customize these buttons with a number of options.
 
